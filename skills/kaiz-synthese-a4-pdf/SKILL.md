@@ -11,7 +11,7 @@ Utiliser ce skill dès que l'utilisateur demande un **PDF imprimable** regroupan
 1. **1 fiche = exactement 1 page A4 paysage (`297 mm × 210 mm`)** : jamais de débordement ni de demi-page orpheline.
 2. **HTML/CSS 100 % autonome (hors ligne)** : zéro dépendance CDN externe (pas de Tailwind CDN ni de police distante), couleurs d'impression claires et contrastées (fond blanc `#ffffff`, encre `#0f172a`, primaire `#1e40af`, vert `#047857`, ambre `#b45309`, rouge `#b91c1c`).
 3. **Français clair (`OPL-004` / `MOC-004`)** : zéro acronyme technique, méthodologique ou administratif opaque sur les fiches.
-4. **Règle des 3 Bacs Étanches (`OPL-002`)** : ne jamais additionner économies nettes, réallocations neutres et coûts évités.
+4. **Séparation financière stricte en français clair** : ne jamais additionner *Économies réelles*, *Réaffectations à budget constant (0 €)*, *Effort budgétaire net assumé* et *Dépenses futures évitées* (et ne jamais employer le jargon interne « bacs comptables »).
 5. **Zéro fichier binaire dans base documentaire de l'utilisateur** : enregistrer le PDF dans le dossier projet local (`~/.gemini/antigravity/scratch/kaiz-system/projects/<dossier>/`) et ne mettre que son chemin en texte brut dans la note-hub base documentaire de l'utilisateur.
 
 ## 2. Gabarit CSS A4 Paysage Verrouillé
