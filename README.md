@@ -1,0 +1,65 @@
+# KAIZ.AI — Moteur Multi-Agents d'Excellence Opérationnelle
+
+**KAIZ.AI** est un système de raisonnement structuré et de gouvernance IA fondé sur trois piliers éprouvés :
+1. **Excellence Opérationnelle (WCM — Prof. Hajime Yamashina)** : 10 piliers techniques, déploiement des coûts (Matrices A à E), résolution de problèmes en 7 étapes, audit 20 critères / 100 points sans demi-point.
+2. **Théorie des Contraintes (*The Goal* — Eliyahu Goldratt)** : focalisation sur le vrai goulot d'étranglement, pilotage par le débit utile (`T / I / OE`), chasse aux optimisations locales illusoires.
+3. **Management par la Confiance (Jean-François Zobrist — FAVI)** : *« Celui qui fait sait »*, séparation *Pourquoi/Quoi* vs *Comment*, suppression des contrôles de méfiance et pilotes volontaires avant généralisation.
+
+Compatible nativement avec **Google Antigravity (Gemini)** et **Anthropic Claude** (Claude Code, Claude Projects, Cowork).
+
+---
+
+## Démarrage rapide (1 commande)
+
+### Sur Antigravity (Gemini)
+```bash
+./scripts/install-antigravity.sh
+```
+Puis, dans n'importe quelle nouvelle conversation :
+> **« Lance une revue KAIZ.AI sur [mon sujet / usine / budget / processus] »**
+
+### Sur Claude (Claude Code / Projects)
+```bash
+./scripts/install-claude.sh /chemin/vers/mon-projet
+```
+Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude.
+
+---
+
+## Ce que contient KAIZ.AI (`v1.0.0`)
+
+- **10 agents spécialisés** (`agents/`) :
+  - *Orchestrateur* (`kaiz-orchestrateur`)
+  - *4 agents de gouvernance avec droit de blocage* : **Stratégie** (veto hors-goulot), **Bon Sens** (carton rouge « Hors-Sol » et zéro acronyme opaque), **Statistique** (blocage donnée non fiable, Test D-A-C, 3 bacs comptables étanches), **Méthode** (verrou d'étape et contre-hypothèse physique).
+  - *5 spécialistes métier* : Déploiement des coûts, Amélioration ciblée, Maintenance & Équipements, Qualité/Sécurité/Environnement/Client, Humain & Culture.
+- **10 skills activables à la demande** (`skills/`) :
+  - `kaiz-lancer-revue` — Point d'entrée unique d'une revue complète verrouillée par étapes
+  - `kaiz-cost-deployment` — Déploiement des coûts, pertes causales/résultantes et matrice Impact/Coût/Facilité
+  - `kaiz-major-kaizen` — Résolution structurée en 7 étapes (5G, 5W+1H, 5 Pourquoi vérifiés)
+  - `kaiz-audit-20-criteria` — Grille d'audit 20 critères / 100 points (zéro demi-point)
+  - `kaiz-benefits-tracking` — Suivi des bénéfices, 3 bacs comptables étanches et stabilité ≥ 3 mois
+  - `kaiz-theory-of-constraints` — Playbook Théorie des Contraintes
+  - `kaiz-entreprise-liberee` — Playbook Confiance & Responsabilisation
+  - `kaiz-synthese-a4-pdf` — Génération de dossiers PDF A4 paysage (1 fiche par page, vérifié visuellement)
+  - `kaiz-agent-kaizen` — Boucle d'auto-amélioration locale (MOC)
+  - `kaiz-feedback-upstream` — Proposition d'amélioration de la méthode vers le mainteneur **100 % anonymisée**
+
+---
+
+## Les 6 Règles d'Or KAIZ.AI
+1. **1 page de synthèse par étape** (format tableau A3/A4) avec arrêt pour validation avant de passer à la suite.
+2. **Zéro acronyme opaque** : toute planche livrée est rédigée en français clair, compréhensible en 5 secondes sans lexique.
+3. **Contre-épreuve physique sur chaque chiffre** : vérification systématique de l'unité, de l'assiette plafond, du cycle pluriannuel et du terrain avant toute conclusion.
+4. **3 bacs comptables étanches** : ne jamais additionner économies nettes, réallocations internes neutres (0 €) et coûts évités.
+5. **Preuve terrain avant généralisation** : pilotes volontaires et règle *« 1 règle nouvelle = 2 formulaires supprimés »*.
+6. **Confidentialité absolue** : aucune télémétrie cachée ; toute proposition d'amélioration de la méthode est anonymisée et validée explicitement par l'utilisateur avant envoi.
+
+---
+
+## Contribuer à l'amélioration de la méthode (sans transfert de données privées)
+Par défaut, en fin de revue ou lorsqu'un utilisateur développe une **méthode plus poussée**, KAIZ.AI lui propose (en opt-in explicite, jamais automatiquement) de partager son amélioration méthodologique **100 % anonymisée** avec le mainteneur.
+
+Vous pouvez aussi déclencher cette étape à tout moment en disant :
+> *« Propose cette amélioration méthodologique à KAIZ.AI »*
+
+Le skill `kaiz-feedback-upstream` purge strictement toute donnée privée (zéro nom d'entreprise, zéro chiffre confidentiel, zéro chemin local), vous fait relire le texte, puis vous ouvre le formulaire dédié sur **https://github.com/noisetiers/kaiz.ai/issues/new?template=kaizen-method-proposal.yml** pour validation par le mainteneur.

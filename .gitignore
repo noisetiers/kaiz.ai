@@ -1,0 +1,9 @@
+# Données locales et privées utilisateur — JAMAIS versionnées dans le produit KAIZ.AI
+.kaiz-memory/
+projects/
+*.pdf
+*.local.md
+.env
+.DS_Store
+__pycache__/
+*.pyc

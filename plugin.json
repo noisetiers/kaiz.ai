@@ -1,0 +1,15 @@
+{
+  "name": "kaiz-ai",
+  "displayName": "KAIZ.AI",
+  "version": "1.0.1",
+  "description": "Système multi-agents d'excellence opérationnelle et de résolution structurée de problèmes (WCM Yamashina × Théorie des Contraintes × Management par la Confiance) : 10 agents, 4 pouvoirs de veto, 10 skills (dont export PDF A4) et boucle d'amélioration continue compatible Gemini et Claude.",
+  "logo": "assets/logo.svg",
+  "author": "KAIZ.AI",
+  "homepage": "https://github.com/noisetiers/kaiz.ai",
+  "repository": "https://github.com/noisetiers/kaiz.ai",
+  "suggestedPrompts": [
+    "Lance une revue KAIZ.AI complète sur [usine, budget, processus ou organisation]",
+    "Conduis une résolution de problème structurée (5 Pourquoi vérifiés) avec contre-épreuve physique des chiffres",
+    "Réalise un auto-audit d'excellence opérationnelle sur 20 critères / 100 points et produis le dossier PDF A4"
+  ]
+}

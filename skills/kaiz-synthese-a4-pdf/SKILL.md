@@ -1,0 +1,30 @@
+---
+name: kaiz-synthese-a4-pdf
+description: Procédure de production d'un dossier PDF imprimable en format A4 paysage (1 fiche de synthèse exacte par page, zéro débordement, français clair sans acronyme opaque) avec vérification visuelle page par page.
+---
+
+# Skill : Export PDF A4 Paysage (1 Fiche par Page, Vérifié Visuellement)
+
+Utiliser ce skill dès que l'utilisateur demande un **PDF imprimable** regroupant les planches de synthèse d'un dossier WCM ou stratégique.
+
+## 1. Principes de Qualité Non Négociables
+1. **1 fiche = exactement 1 page A4 paysage (`297 mm × 210 mm`)** : jamais de débordement ni de demi-page orpheline.
+2. **HTML/CSS 100 % autonome (hors ligne)** : zéro dépendance CDN externe (pas de Tailwind CDN ni de police distante), couleurs d'impression claires et contrastées (fond blanc `#ffffff`, encre `#0f172a`, primaire `#1e40af`, vert `#047857`, ambre `#b45309`, rouge `#b91c1c`).
+3. **Français clair (`OPL-004` / `MOC-004`)** : zéro acronyme technique, méthodologique ou administratif opaque sur les fiches.
+4. **Règle des 3 Bacs Étanches (`OPL-002`)** : ne jamais additionner économies nettes, réallocations neutres et coûts évités.
+5. **Zéro fichier binaire dans base documentaire de l'utilisateur** : enregistrer le PDF dans le dossier projet local (`~/.gemini/antigravity/scratch/kaiz-system/projects/<dossier>/`) et ne mettre que son chemin en texte brut dans la note-hub base documentaire de l'utilisateur.
+
+## 2. Gabarit CSS A4 Paysage Verrouillé
+- `@page { size: A4 landscape; margin: 0; }`
+- Chaque fiche est un conteneur `.page { width: 297mm; height: 210mm; padding: 6.5mm 7.5mm 6mm 7.5mm; display: flex; flex-direction: column; gap: 2.6mm; page-break-after: always; overflow: hidden; }`
+- En-tête compact avec fil d'Ariane + 4 feux de gouvernance sur une seule ligne (`white-space: nowrap; font-size: 5.6pt`).
+- Corps en grille `grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr);` (ou 2 colonnes équilibrées pour une fiche d'audit terrain).
+
+## 3. Pipeline de Génération & Vérification Visuelle Obligatoire
+1. Générer la source HTML autonome dans le répertoire `scratch/` de la conversation.
+2. Compiler le PDF via Google Chrome headless (`--headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf=<sortie.pdf> file://<source.html>`).
+3. Vérifier dans le sandbox avec `swift` + `PDFKit` :
+   - Nombre exact de pages (`pageCount == N`),
+   - Dimensions exactes A4 paysage (`~842 × 595 pt`),
+   - Rendu de chaque page en PNG (`page-1.png` … `page-N.png`).
+4. **Inspecter visuellement chaque PNG avec `read_file`** avant livraison : corriger immédiatement tout chevauchement, texte coupé ou pill trop large en bordure d'en-tête, puis re-vérifier.

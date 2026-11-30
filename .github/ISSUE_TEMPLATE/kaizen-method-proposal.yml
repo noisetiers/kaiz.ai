@@ -1,0 +1,69 @@
+name: "Proposition d'amélioration méthodologique (Kaizen Upstream)"
+description: "Proposer une amélioration anonymisée de la méthode KAIZ.AI pour revue par le mainteneur (zéro donnée personnelle ou client)"
+title: "[KAIZEN] "
+labels: ["kaizen-upstream", "moc-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ### Confidentialité absolue
+        Ce formulaire sert uniquement à améliorer la **méthode KAIZ.AI** (règles, verrous, agents, skills).
+        **N'incluez jamais** de nom d'entreprise, de client, de personne, de chiffre réel ni de chemin de fichier local.
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plateforme utilisée
+      options:
+        - Antigravity (Gemini)
+        - Claude (Code / Projects / Cowork)
+        - Les deux
+    validations:
+      required: true
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Composant KAIZ.AI visé
+      options:
+        - rules/AGENTS.md (Règles globales)
+        - agents/ (Un ou plusieurs des 10 agents)
+        - skills/ (Un skill existant ou nouveau)
+        - adapters/claude/ (Adaptateur Claude)
+        - templates/ ou Export PDF A4
+    validations:
+      required: true
+
+  - type: textarea
+    id: gap
+    attributes:
+      label: 1. Écart méthodologique observé (100 % anonymisé)
+      description: Quel biais, oubli ou friction de raisonnement avez-vous constaté ?
+    validations:
+      required: true
+
+  - type: textarea
+    id: root_cause
+    attributes:
+      label: 2. Cause racine dans la méthode actuelle
+      description: Pourquoi les règles actuelles n'ont-elles pas bloqué cet écart ?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 3. Modification générique proposée
+      description: Nouvelle règle, test de contrôle ou amélioration proposée.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: 4. Attestation Zéro Donnée Privée
+      options:
+        - label: Je confirme que cette proposition ne contient aucun nom d'entreprise, de client, de personne, ni aucun chiffre confidentiel ou chemin local.
+          required: true
+        - label: Je consens à ce que le mainteneur intègre cette amélioration méthodologique générique dans une future version de KAIZ.AI.
+          required: true
