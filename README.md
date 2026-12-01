@@ -26,18 +26,19 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 
 ---
 
-## Ce que contient KAIZ.AI (`v1.0.0`)
+## Ce que contient KAIZ.AI (`v1.2.0`)
 
-- **10 agents spécialisés** (`agents/`) :
+- **13 agents spécialisés** (`agents/`) :
   - *Orchestrateur* (`kaiz-orchestrateur`)
-  - *4 agents de gouvernance avec droit de blocage* : **Stratégie** (veto hors-goulot), **Bon Sens** (carton rouge « Hors-Sol » et zéro acronyme opaque), **Statistique** (blocage donnée non fiable, Test D-A-C, 3 bacs comptables étanches), **Méthode** (verrou d'étape et contre-hypothèse physique).
-  - *5 spécialistes métier* : Déploiement des coûts, Amélioration ciblée, Maintenance & Équipements, Qualité/Sécurité/Environnement/Client, Humain & Culture.
+  - *4 agents de gouvernance avec droit de blocage* : **Stratégie** (veto hors-goulot), **Bon Sens** (carton rouge « Hors-Sol » et zéro acronyme opaque), **Statistique** (blocage donnée non fiable, Test D-A-C, catégories financières strictement séparées), **Méthode** (verrou d'étape et contre-hypothèse physique).
+  - *5 spécialistes métier* : Déploiement des coûts, Amélioration ciblée, Maintenance & Équipements, Qualité/Sécurité/Environnement/Client, Humain & Culture (subsidiarité en 3 étages).
+  - *3 gardiens qualité & clôture PDCA* : **Déjargonnage** (`kaiz-dejargonnage` — sas français clair avant chaque livraison), **Conclusion** (`kaiz-conclusion` — regard neuf confrontant froidement la Fiche 0 aux résultats finaux) et **Relance** (`kaiz-relance` — Fiche 6 ciblée sur les seuls manques détectés, sans toucher aux acquis).
 - **10 skills activables à la demande** (`skills/`) :
   - `kaiz-lancer-revue` — Point d'entrée unique d'une revue complète verrouillée par étapes
   - `kaiz-cost-deployment` — Déploiement des coûts, pertes causales/résultantes et matrice Impact/Coût/Facilité
   - `kaiz-major-kaizen` — Résolution structurée en 7 étapes (5G, 5W+1H, 5 Pourquoi vérifiés)
   - `kaiz-audit-20-criteria` — Grille d'audit 20 critères / 100 points (zéro demi-point)
-  - `kaiz-benefits-tracking` — Suivi des bénéfices, 3 bacs comptables étanches et stabilité ≥ 3 mois
+  - `kaiz-benefits-tracking` — Suivi des bénéfices, catégories financières strictement séparées et stabilité ≥ 3 mois
   - `kaiz-theory-of-constraints` — Playbook Théorie des Contraintes
   - `kaiz-entreprise-liberee` — Playbook Confiance & Responsabilisation
   - `kaiz-synthese-a4-pdf` — Génération de dossiers PDF A4 paysage (1 fiche par page, vérifié visuellement)
@@ -49,8 +50,8 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 ## Les 6 Règles d'Or KAIZ.AI
 1. **1 page de synthèse par étape** (format tableau A3/A4) avec arrêt pour validation avant de passer à la suite.
 2. **Zéro acronyme opaque** : toute planche livrée est rédigée en français clair, compréhensible en 5 secondes sans lexique.
-3. **Contre-épreuve physique sur chaque chiffre** : vérification systématique de l'unité, de l'assiette plafond, du cycle pluriannuel et du terrain avant toute conclusion.
-4. **3 bacs comptables étanches** : ne jamais additionner économies nettes, réallocations internes neutres (0 €) et coûts évités.
+3. **Contre-épreuve physique & réalité réglementaire** : vérification systématique de l'unité, de l'assiette plafond, du cycle pluriannuel et du terrain avant toute conclusion — et **Test de Réalité Réglementaire (`MP-003`)** pour ne jamais transformer une loi ou un quota sans sanction (ou déjà couvert par l'offre standard) en faux marché nouveau.
+4. **Catégories financières strictement séparées** : ne jamais additionner économies réelles, réaffectations à budget constant (0 €), effort budgétaire net assumé et dépenses futures évitées.
 5. **Preuve terrain avant généralisation** : pilotes volontaires et règle *« 1 règle nouvelle = 2 formulaires supprimés »*.
 6. **Confidentialité absolue** : aucune télémétrie cachée ; toute proposition d'amélioration de la méthode est anonymisée et validée explicitement par l'utilisateur avant envoi.
 

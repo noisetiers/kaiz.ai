@@ -47,11 +47,21 @@ Activer ce skill dès que l'utilisateur demande : *« Lance une revue KAIZ.AI su
 3. Appliquer le filtre **Zobrist** (*Pourquoi/Quoi* vs *Comment*, règle *« 1 règle nouvelle = 2 formulaires supprimés »*) et proposer des scénarios clairs (dont un pacte équilibré de type 50/50) avec **graphique comparatif des leviers financiers**.
 4. Ajouter la **Fiche 4** (relue par `kaiz-dejargonnage`) et **s'arrêter pour validation**.
 
-### Étape 5 — Responsabilité au Plus Près du Terrain (Subsidiarité), Pilotes & Clôture (Porte 6)
+### Étape 5 — Responsabilité au Plus Près du Terrain (Subsidiarité), Pilotes & Bouclage Indépendant (Porte 6)
 1. Bâtir la **carte de subsidiarité en 3 étages** (*Terrain direct → Établissement/Entité locale → Niveau central*) précisant qui décide quoi au plus près du terrain sans remonter inutilement au sommet.
 2. Bâtir la feuille de route en 3 phases, le protocole de **pilotes volontaires** avant généralisation, les seuils de validation (stabilité ≥ 3 cycles) et les textes/standards à mettre à jour (et lourdeurs à supprimer).
-3. Ajouter la **Fiche 5** (relue par `kaiz-dejargonnage`) au support visuel interactif.
-3. Proposer systématiquement :
-   - la génération du **dossier PDF A4 paysage** (1 fiche exacte par page, via `kaiz-synthese-a4-pdf`),
-   - la capitalisation locale des leçons (`kaiz-agent-kaizen`),
-   - **et par défaut (en opt-in explicite)**, demander à l'utilisateur s'il souhaite partager de façon **100 % anonymisée** les méthodes ou améliorations plus poussées découvertes pendant la revue vers `https://github.com/noisetiers/kaiz.ai` (`kaiz-feedback-upstream`) afin d'enrichir les futures versions de KAIZ.AI.
+3. Convoquer **`kaiz-conclusion`** (regard neuf) pour confronter froidement la **Fiche 0** aux résultats réels des **Fiches 4–5** : réponse directe en 3 phrases, statut de chaque finalité initiale (*Atteint / Partiellement atteint / Non couvert*), liste franche des points non résolus et verdict (`BOUCLÉ` / `BOUCLÉ AVEC RÉSERVES` / `HORS SUJET`).
+4. Ajouter la **Fiche 5** (incluant le bilan indépendant, relue par `kaiz-dejargonnage`) au support visuel interactif.
+
+### Étape 6 (Conditionnelle) — Relance Ciblée sur les Écarts & Clôture Définitive (`kaiz-relance`)
+Si `kaiz-conclusion` rend un verdict **`BOUCLÉ AVEC RÉSERVES`** ou **`HORS SUJET`** (et si l'utilisateur confirme la relance) :
+1. Convoquer **`kaiz-relance`** en conservant **100 % des acquis livrés dans les Fiches 0 à 5** (zéro remise à plat), pour traiter **uniquement** les manques exacts détectés.
+2. Soumettre chaque complément à **`kaiz-statistique`** (Test D-A-C, zéro double compte avec la Fiche 4, catégories financières séparées) et **`kaiz-bon-sens`** (réalisme terrain et anti-bureaucratie).
+3. Re-convoquer **`kaiz-conclusion`** pour vérifier la levée des réserves et prononcer le verdict **`BOUCLÉ`** (en séparant strictement ce qui est résolu techniquement des choix démocratiques/stratégiques du décideur — **1 passe de relance maximum**).
+4. Ajouter la **Fiche 6 (Complément & Bouclage final)** (relue par `kaiz-dejargonnage`) au support visuel interactif.
+
+### Clôture de la Revue (propositions systématiques)
+Proposer systématiquement :
+- la génération du **dossier PDF A4 paysage** (1 fiche exacte par page : 6 ou 7 pages selon relance, via `kaiz-synthese-a4-pdf`),
+- la capitalisation locale des leçons (`kaiz-agent-kaizen`),
+- **et par défaut (en opt-in explicite)**, demander à l'utilisateur s'il souhaite partager de façon **100 % anonymisée** les méthodes ou améliorations plus poussées découvertes pendant la revue vers `https://github.com/noisetiers/kaiz.ai` (`kaiz-feedback-upstream`) afin d'enrichir les futures versions de KAIZ.AI.
