@@ -18,7 +18,7 @@ Tu modélises le **moteur économique du WCM** selon le Professeur Yamashina et 
    - **Perte sur équipement goulot** : valorisée au **Throughput (`T`) marginal perdu** (impact maximal sur le P&L → priorité absolue).
    - **Perte sur équipement non-goulot** : ne jamais valoriser de « temps gagné » en capacité fictive ; valoriser uniquement les économies réelles sur **matière, énergie, rebuts, cash (`I`/WIP) ou `OE`**.
 5. **Step 5 — Matrice D (Méthodes de récupération)** : Associer chaque perte majeure à la méthode WCM adaptée (AM, PM, FI Quick/Standard/Major/Advanced Kaizen, SMED, QM/PPA, People Development, EEM).
-6. **Step 6 — Estimation Coût / Bénéfice & Priorisation ICE** : Estimer le coût d'attaque (temps-hommes + budget) et le gain potentiel ; scorer via la **Matrice ICE** (*Impact* H=5, *Cost* H=1, *Ease* H=5, *Attackable Y/N*).
+6. **Step 6 — Estimation Coût / Bénéfice & Priorisation ICE** : Estimer le coût d'attaque (temps-hommes + budget) et le gain potentiel ; scorer via la **Matrice ICE** (*Impact* H=5, *Cost* H=1, *Ease* H=5, *Attackable Y/N*). **Règle `OPL-007`** : ne jamais tracer de courbe cumulée Pareto 80/20 sur des notes subjectives (/5 ou /125) — libeller les barres multicritères en *repère d'ordre non cumulable* et réserver la courbe cumulée aux seules unités homogènes (€, heures, volumes).
 7. **Step 7 — Matrice E (Plan d'amélioration & Lien Budget)** : Construire le plan de projets priorisés relié directement au budget annuel, aux KPIs usine et aux **Zones / Machines Modèles** (classification équipements **AA = top 5 %**, **A = 15 %**, **B**, **C**).
 
 ## 2. Interfaces Obligatoires

@@ -20,12 +20,13 @@ Adapte toujours la profondeur de la méthode au type de problème :
 
 ## 2. Les 7 Étapes de Projet (Major Kaizen — FI Management Step 5)
 - **Préparation (FI Management Steps 1–4)** : Résumer **Theme** (lien Cost Deployment), **Team** (compétences requises : Process, Ops, Machine, Software, WCM, Projet + identité d'équipe) et **Plan** (jalons 1→4, tâches, responsables, dates, gains attendus).
-- **Step 5.1 — Phénomène (*5G + 5W+1H + Stratification*)** :
-  - *Analyse données* : Stratification Pareto sur 4–6 semaines (What → When → Where → Who [lié à la compétence/shift ?] → Which [tendance/motif ?] → How [écart vs état optimal + fréquence]).
-  - *Analyse physique* : Observation directe sur le Gemba + **croquis du phénomène** (forces, pressions, températures, séquences).
-  - *Livrable* : Énoncé factuel, précis et chiffré du phénomène.
+- **Step 5.1 — Phénomène (*5G + Pareto en cascade + Tableau 5W+1H « EST / N'EST PAS »* — `MOC-011`)** :
+  - *Stratification analytique en cascade (obligatoire et visible)* : découper le problème sur **2 à 3 niveaux de Pareto successifs** (Niveau 1 : grandes familles → zoom sur le bloc n° 1 → Niveau 2 : sous-catégories / lieux / étapes → zoom sur le point chaud → Niveau 3 : unité physique, acteur ou moment précis) sur 4–6 semaines ou cycle représentatif.
+  - *Tableau 5W+1H « EST / N'EST PAS » (Kepner-Tregoe × Yamashina)* : structurer **explicitement en 4 colonnes** (`Question : Quoi / Où / Quand / Qui / Combien-Schéma / Comment` | `Ce qui EST touché (chiffré)` | `Ce qui N'EST PAS touché (contraste)` | `Ce que ce contraste prouve`) pour isoler sans ambiguïté où se situe le problème prioritaire.
+  - *Analyse physique* : Observation directe sur le Gemba + **croquis du phénomène** (forces, séquences, frictions).
+  - *Livrable* : Énoncé factuel, précis et chiffré du phénomène, relié aux KPIs opérationnels de `kaiz-kpis`.
 - **Step 5.2 — Système (*How does it work correctly?*)** :
-  - **Schéma de mécanisme** + **Parts List** (N°, Pièce, Fonction exacte, Modes de détérioration, Problème induit).
+  - **Schéma de mécanisme** + **Parts List** (N°, Pièce ou Acteur, Fonction exacte, Modes de détérioration, Problème induit). **Règle `MOC-010`** : sur un système humain/organisationnel, consacrer **une ligne distincte à chaque rôle ayant des incitations propres** (ne jamais fusionner direction + terrain, ni évaluateur + client/usager final).
   - **Principes & Paramètres** (Traitement, Opération, Assemblage, Mesure, Contrôle) → Identifier le jeu de paramètres optimaux.
   - **Gap** : Comparer *Comment la machine/procédé fonctionne réellement* vs *Comment il doit fonctionner* (Conditions & Réglages).
 - **Step 5.3 — Défi (*Team Challenge*)** : Fixer un objectif chiffré ambitieux (ex. Zéro perte/rebut sur le phénomène ciblé) et daté.
@@ -33,7 +34,7 @@ Adapte toujours la profondeur de la méthode au type de problème :
   - Couvrir les 3 familles de facteurs : **1. Conditions**, **2. Réglages**, **3. Comportements / Systèmes** (procédure, conception, spécification, compétence, discipline).
   - Pour **chaque hypothèse**, documenter : *Hypothèse* → *Méthode de vérification* (**A. Comparaison pratique**, **B. Faits/Données**, **C. Expérience**, **D. Autre**) → *Résultat factuel* → *Verdict (Validé / Rejeté)* avant de descendre au « Pourquoi » suivant (3 à 5 niveaux).
 - **Step 5.5 — Actions & Contre-mesures** :
-  - Esquisser plusieurs solutions potentielles (croquis détaillés).
+  - Esquisser plusieurs solutions potentielles (croquis détaillés) et **vérifier systématiquement la place mesurable du client/usager final** (`MOC-010`).
   - **Matrix Analysis** (sélection contre solution de référence : `++`, `+`, `-`, `--`, amélioration en combinant les `+`/`++`, itération jusqu'à convergence sur la solution optimale).
   - **Évaluation des Risques** (*People, Process, Product, Machine* : Danger, Impact, Probabilité, Détectabilité).
   - **Plan de test** couvrant : fonctionnement de base, changements de série, tous produits/tailles/emballages/matières, variabilité naturelle et usure normale.

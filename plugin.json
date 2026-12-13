@@ -1,8 +1,8 @@
 {
   "name": "kaiz-ai",
   "displayName": "KAIZ.AI",
-  "version": "1.2.0",
-  "description": "Système multi-agents d'excellence opérationnelle et de résolution structurée de problèmes (WCM Yamashina × Théorie des Contraintes × Management par la Confiance & Subsidiarité) : 13 agents (dont Déjargonnage, Conclusion & Relance), 4 pouvoirs de veto, Fiche 0 universelle, boucle de clôture PDCA, visuels Pareto/camemberts, export PDF A4 et auto-amélioration compatible Gemini et Claude.",
+  "version": "1.4.0",
+  "description": "Système multi-agents d'excellence opérationnelle et de résolution structurée de problèmes (WCM Yamashina × Théorie des Contraintes × Management par la Confiance & Subsidiarité) : 14 agents (dont Qualification Amont des Sources de Données, KPIs Opérationnels, Déjargonnage, Conclusion anti-dérive & Relance), 4 pouvoirs de veto, Fiche 0 + Plan de Sources, Pareto en cascade & 5W+1H Est/N'est pas, Pilier RH, export PDF A4 et auto-amélioration compatible Gemini et Claude.",
   "logo": "assets/logo.svg",
   "author": "KAIZ.AI",
   "homepage": "https://github.com/noisetiers/kaiz.ai",

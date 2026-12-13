@@ -18,10 +18,10 @@ Utiliser ce skill dès que l'utilisateur demande un **PDF imprimable** regroupan
 - `@page { size: A4 landscape; margin: 0; }`
 - Chaque fiche est un conteneur `.page { width: 297mm; height: 210mm; padding: 6.5mm 7.5mm 6mm 7.5mm; display: flex; flex-direction: column; gap: 2.6mm; page-break-after: always; overflow: hidden; }`
 - En-tête compact avec fil d'Ariane + 4 feux de gouvernance sur une seule ligne (`white-space: nowrap; font-size: 5.6pt`).
-- Corps en grille `grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr);` (ou 2 colonnes équilibrées pour une fiche d'audit terrain).
+- Corps en grille `grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr);` — **ou mise en page asymétrique 2/3 (`MOC-011`)** sur les Fiches 1 et 2 pour consacrer les 2/3 de la page au **Pareto en cascade (2–3 niveaux)** et au **tableau 5W+1H « EST / N'EST PAS »** (sans écraser l'analyse dans une petite case).
 
 ## 3. Pipeline de Génération & Vérification Visuelle Obligatoire
-1. Générer la source HTML autonome dans le répertoire `scratch/` de la conversation.
+1. Générer la source HTML autonome dans le répertoire `scratch/` de la conversation et exécuter un **contrôle automatique anti-sigles/abréviations résiduels** (`MOC-010` : vérifier zéro acronyme opaque type `PIB`, `KPI`, `MOC`, `OPL`, `5W+1H` ni abréviation non expliquée avant compilation).
 2. Compiler le PDF via Google Chrome headless (`--headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf=<sortie.pdf> file://<source.html>`).
 3. Vérifier dans le sandbox avec `swift` + `PDFKit` :
    - Nombre exact de pages (`pageCount == N`),
