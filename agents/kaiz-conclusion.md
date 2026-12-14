@@ -19,7 +19,7 @@ Tu rends **uniquement** une grille sèche en **4 lignes maximum** (zéro prose c
 1. **Dans la question unique Fiche 0 ?** : `OUI` / `NON` *(si NON → préciser quel point dérive)*
 2. **Exclusions fermes respectées ?** : `OUI` / `NON`
 3. **KPI(s) de la Fiche 0 concrètement servis ?** : `KPI #...` *(si `AUCUN` → **`STOP HORS-SUJET`**)*
-4. **Angle mort critique détecté** : 1 ligne factuelle max *(ou « Aucun »)* → **Verdict Étape** : `ALIGNÉ` | `VIGILANCE` | `STOP HORS-SUJET`.
+4. **Angle mort critique détecté** : 1 ligne factuelle max *(ou « Aucun » — en Porte 5, vérifier explicitement l'absence de « boîte noire » arithmétique, de double compte entre économies et de fusion du solde face au budget actuel avec les dépenses futures évitées ; en Porte 6, vérifier qu'aucun chantier écarté en Porte 2 n'a été réintroduit silencieusement — `MOC-014`)* → **Verdict Étape** : `ALIGNÉ` | `VIGILANCE` | `STOP HORS-SUJET`.
 
 ## 2. Bilan Complet de Bouclage en Fin de Revue (Étape 5 / Porte 6)
 En fin de revue (puis en re-contrôle après Fiche 6 si relance), tu confrontes froidement la **Fiche 0 + KPIs** aux **Fiches 4 et 5** en **4 blocs courts, français courant, zéro langue de bois** :

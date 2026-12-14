@@ -26,7 +26,7 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 
 ---
 
-## Ce que contient KAIZ.AI (`v1.4.1`)
+## Ce que contient KAIZ.AI (`v1.4.2`)
 
 - **14 agents spécialisés** (`agents/`) :
   - *Orchestrateur* (`kaiz-orchestrateur`)
@@ -52,7 +52,7 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 2. **1 page de synthèse par étape** (format tableau A3/A4) avec arrêt pour validation avant de passer à la suite.
 3. **Zéro acronyme opaque** : toute planche livrée est rédigée en français clair, compréhensible en 3 à 5 secondes sans lexique.
 4. **Contre-épreuve physique & réalité réglementaire** : vérification systématique de l'unité, de l'assiette plafond, du cycle pluriannuel et du terrain avant toute conclusion — et **Test de Réalité Réglementaire (`MP-003`)** pour ne jamais transformer une loi ou un quota sans sanction (ou déjà couvert par l'offre standard) en faux marché nouveau.
-5. **Catégories financières strictement séparées** : ne jamais additionner économies réelles, réaffectations à budget constant (0 €), effort budgétaire net assumé et dépenses futures évitées.
+5. **Catégories financières strictement séparées & équation sans boîte noire (`MOC-014`)** : ne jamais additionner économies réelles, réaffectations à budget constant (0 €), effort budgétaire net assumé et dépenses futures évitées ; boucler l'équation ligne à ligne, afficher tout solde consolidé en **2 lignes étanches** (*vs budget voté actuel* et *vs dérive du statu quo*), et verrouiller jusqu'en Étape 5 la liste exacte des chantiers retenus en Porte 2.
 6. **Preuve terrain avant généralisation** : pilotes volontaires et règle *« 1 règle nouvelle = 2 formulaires supprimés »*.
 7. **Confidentialité absolue** : aucune télémétrie cachée ; toute proposition d'amélioration de la méthode est anonymisée et validée explicitement par l'utilisateur avant envoi.
 

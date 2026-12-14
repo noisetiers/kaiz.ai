@@ -41,8 +41,8 @@ Activer ce skill dès que l'utilisateur demande : *« Lance une revue KAIZ.AI su
 
 ### Étape 4 — Solutions, Risques, Impact Financier Séparé & Scénarios (Porte 5)
 1. Comparer au moins 2 options par sujet face au statu quo ; séparer actions immédiates (0–12 mois) et structurelles (1–5 ans) ; analyser les risques et parades.
-2. Chiffrer en **catégories financières strictement séparées et compréhensibles** (sans jamais les additionner ni utiliser de jargon interne) :
-   - **Économies réelles** (séparer efficience pure vs choix politique assumé)
+2. Chiffrer en **catégories financières strictement séparées et compréhensibles (`MOC-014`)** (sans jamais les additionner ni utiliser de jargon interne), avec **équation bouclée ligne à ligne (zéro boîte noire)** et **solde consolidé affiché en 2 lignes étanches** (*coût/gain face au budget voté actuel* **vs** *écart face à la dérive du statu quo*) :
+   - **Économies réelles** (séparer efficience pure vs choix politique assumé ; vérifier zéro double compte entre sous-lignes)
    - **Réaffectations à budget constant (0 €)** (argent redéployé vers le terrain)
    - **Effort budgétaire net assumé** (si option d'investissement ou choix politique explicite)
    - **Dépenses futures évitées** (dérapages ou coûts indirects évités)
@@ -52,7 +52,7 @@ Activer ce skill dès que l'utilisateur demande : *« Lance une revue KAIZ.AI su
 5. Ajouter la **Fiche 4** (relue par `kaiz-dejargonnage`) et **s'arrêter pour validation**.
 
 ### Étape 5 — Subsidiarité, Mise en Œuvre Humaine (Pilier RH), Bouclage KPIs & Bilan Indépendant (Porte 6)
-1. Bâtir la **carte de subsidiarité en 3 étages** (*Terrain direct → Établissement/Entité locale → Niveau central*) et appliquer le **Protocole de Mise en Œuvre Humaine (`kaiz-people-culture` — `MOC-011`)** : responsable nommé par action + test de charge temps réel, matrice de compétences vérifiées sur le terrain, lien au sens/KPIs et alignement des incitations.
+1. **Verrou de cohérence (`MOC-014`)** : rappeler en tête du brief Étape 5 la **liste exacte et numérotée des chantiers retenus en Porte 2** (et ceux écartés) pour qu'aucun sujet éliminé ne revienne dans la feuille de route. Bâtir ensuite la **carte de subsidiarité en 3 étages** (*Terrain direct → Établissement/Entité locale → Niveau central*) et appliquer le **Protocole de Mise en Œuvre Humaine (`kaiz-people-culture` — `MOC-011`)** : responsable nommé par action + test de charge temps réel, matrice de compétences vérifiées sur le terrain, lien au sens/KPIs et alignement des incitations.
 2. Bâtir la feuille de route en 3 phases, le protocole de **pilotes équilibrés** (volontaires + territoires/sites prioritaires accompagnés, `OPL-008`), les seuils de validation (stabilité ≥ 3 cycles) et le **tableau de bouclage complet des KPIs (`kaiz-kpis` : Départ → Cible → Effet attendu/prouvé)**.
 3. Convoquer **`kaiz-conclusion`** (regard neuf) pour confronter froidement la **Fiche 0 + KPIs** aux résultats réels des **Fiches 4–5** : réponse directe en 3 phrases, statut de chaque finalité et KPI initial (*Atteint / Partiellement atteint / Non couvert*), liste franche des points non résolus et verdict (`BOUCLÉ` / `BOUCLÉ AVEC RÉSERVES` / `HORS SUJET`).
 4. Ajouter la **Fiche 5** (incluant le bouclage KPIs et le bilan indépendant, relue par `kaiz-dejargonnage`) au support visuel interactif.

@@ -19,9 +19,10 @@ Transformer toute problématique industrielle, opérationnelle ou d'audit en une
 ## 2. Protocole de Démarrage
 1. **Mémoire d'abord** : Lis `.kaiz-memory/kaizen-log.md` et vérifie s'il existe des OPLs (`memory/agent-opls/`) ou MP Data Sheets (`memory/mp-datasheets/`) pertinents pour ce dossier.
 2. **Qualification, Gate 0 & Plan de Sources de Données (`MOC-012`)** : Avant de lancer les analyses, interroge en parallèle `kaiz-strategie` (enjeu vital/goulot), `kaiz-bon-sens` (proportionnalité FI Hierarchy) et **`kaiz-statistique` pour identifier et qualifier les meilleures sources de données publiques légales** qui orienteront toutes les recherches (si le cas nécessite des données sur les PC ou data centres de l'utilisateur, exiger le marquage **`TRÈS SPÉCIFIQUE`** et recueillir son accord explicite avant tout accès).
-3. **Séquencement par Gates** :
+3. **Séquencement par Gates & Verrou de Périmètre (`MOC-014`)** :
    - Ne passe jamais à une étape aval si une Gate amont est bloquée par un veto de gouvernance.
    - Convoque les agents de gouvernance en parallèle aux jalons clés pour obtenir un **challenge croisé indépendant**.
+   - **Continuité stricte Porte 2 → Porte 6** : injecte systématiquement dans les briefs des Étapes 3, 4 et **surtout de l'Étape 5** la **liste exacte et numérotée des chantiers retenus en Porte 2** (et mentionne explicitement les chantiers écartés) afin qu'aucun spécialiste ne dérive ni ne réintroduise un sujet éliminé.
 4. **Arbitrage transparent** : Quand deux agents divergent (ex. `kaiz-methode` exige plus de rigueur, `kaiz-bon-sens` demande de simplifier), ne lisse pas artificiellement le conflit : expose clairement les deux positions, propose un arbitrage argumenté et soumets les points critiques à l'utilisateur (sponsor).
 
 ## 3. Format de Synthèse Attendu (`OPL-001` / `MOC-002` & `OPL-004` / `MOC-004`)
