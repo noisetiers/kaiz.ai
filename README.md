@@ -26,10 +26,10 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 
 ---
 
-## Ce que contient KAIZ.AI (`v1.5.0`)
+## Ce que contient KAIZ.AI (`v1.6.0`)
 
-- **17 agents spécialisés** (`agents/`) :
-  - *4 agents de gouvernance avec droit de blocage* : **Stratégie** (veto hors-goulot, Goulot Interne vs Externe, Carte des Piliers, anticipation goulot n° 2), **Bon Sens** (carton rouge « Hors-Sol », plafond anti-bureaucratie 1/2/3 spécialistes et zéro acronyme opaque), **Statistique & Données** (**qualification amont hors a priori des données les plus à la pointe d'experts et d'un éventail élargi de points de vue documentés** — collecte 100 % légale + marquage **`TRÈS SPÉCIFIQUE`** avec accord explicite pour PC/data centres utilisateur, Pareto en cascade, Test D-A-C, contrôle **moyenne vs variabilité**, catégories financières strictement séparées), **Méthode** (verrou `STOP GATE` anti-oubli de Piliers actifs, ordre TOC Exploiter → Subordonner → Élever, plancher Sécurité, contre-hypothèse physique et Route Map `AA → A → B`).
+- **18 agents spécialisés** (`agents/`) :
+  - *4 agents de gouvernance avec droit de blocage + 1 éclaireur Prospective (`MOC-016`)* : **Stratégie** (veto stratégique unique, Goulot Interne vs Externe, Carte des Piliers, 3 Horizons simultanés, anticipation goulot n° 2), **Prospective Long Terme** (`kaiz-prospective` — éclaireur & stress-testeur 5–15+ ans en binôme étroit avec `Stratégie` aux Portes 00, 5 et 6, sans droit de veto : 2–3 ruptures sourcées, test anti-impasse, options an 1 et signaux d'alerte avancés), **Bon Sens** (carton rouge « Hors-Sol », plafond anti-bureaucratie 1/2/3 spécialistes et zéro acronyme opaque), **Statistique & Données** (**qualification amont hors a priori des données les plus à la pointe d'experts et d'un éventail élargi de points de vue documentés** — collecte 100 % légale + marquage **`TRÈS SPÉCIFIQUE`** avec accord explicite pour PC/data centres utilisateur, Pareto en cascade, Test D-A-C, contrôle **moyenne vs variabilité**, catégories financières strictement séparées), **Méthode** (verrou `STOP GATE` anti-oubli de Piliers actifs, ordre TOC Exploiter → Subordonner → Élever, compatibilité 3 Horizons, plancher Sécurité, contre-hypothèse physique et Route Map `AA → A → B`).
   - *8 spécialistes métiers couvrant 100 % des 10 Piliers WCM (`MOC-015`)* :
     - **Sécurité & Environnement** (`kaiz-she` — P1/P2, plancher sécurité Porte 5)
     - **Service Client & Flux** (`kaiz-service-client-flux` — P3, Tambour–Tampon–Corde / DBR, variabilité & fractionnement lots)
@@ -55,15 +55,16 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 
 ---
 
-## Les 8 Règles d'Or KAIZ.AI
+## Les 9 Règles d'Or KAIZ.AI
 1. **Qualification amont des sources de données hors a priori (`MOC-012` / `MOC-013`)** : avant toute analyse, l'agent Données qualifie un panel court (5 à 8 sources) combinant **les données les plus à la pointe d'experts** et **une pluralité élargie de points de vue documentés** (collecte 100 % légale, zéro hackage), laissant ensuite la méthode trancher sur preuves ce qu'elle retient ou élimine ; si un sujet appelle des données situées sur les PC ou data centres de l'utilisateur, il le signale en **`TRÈS SPÉCIFIQUE`** et demande systématiquement son accord explicite.
 2. **Poka-Yoke Piliers & 6 Verrous TOC *The Goal* (`MOC-015`)** : Carte d'Activation des 10 Piliers (2–3 actifs max sur le goulot) contrôlée par des tiers (`Méthode` + `Conclusion`), plafond anti-bureaucratie (1/2/3 spécialistes), ordre obligatoire **Exploiter à 0 € → Subordonner (DBR + qualité amont du goulot + oisiveté utile des non-goulots) → Élever/Investir**, plancher Sécurité obligatoire en Porte 5, déploiement `AA → A → B` et anticipation du **goulot n° 2**.
-3. **1 page de synthèse par étape** (format tableau A3/A4) avec arrêt pour validation avant de passer à la suite.
-4. **Zéro acronyme opaque** : toute planche livrée est rédigée en français clair, compréhensible en 3 à 5 secondes sans lexique.
-5. **Contre-épreuve physique, variabilité & réalité réglementaire** : vérification systématique de l'unité, de l'assiette plafond, du cycle pluriannuel, de la **dispersion (moyenne vs 90e centile)** et du terrain avant toute conclusion — et **Test de Réalité Réglementaire (`MP-003`)** pour ne jamais transformer une loi ou un quota sans sanction (ou déjà couvert par l'offre standard) en faux marché nouveau.
-6. **Catégories financières strictement séparées & équation sans boîte noire (`MOC-014`)** : ne jamais additionner économies réelles, réaffectations à budget constant (0 €), effort budgétaire net assumé et dépenses futures évitées ; boucler l'équation ligne à ligne, afficher tout solde consolidé en **2 lignes étanches** (*vs budget voté actuel* et *vs dérive du statu quo*), et verrouiller jusqu'en Étape 5 la liste exacte des chantiers retenus en Porte 2.
-7. **Preuve terrain avant généralisation** : pilotes équilibrés sur zone modèle `AA → A → B` (≥ 3 cycles stables) et règle *« 1 règle nouvelle = 2 formulaires supprimés »*.
-8. **Confidentialité absolue** : aucune télémétrie cachée ; toute proposition d'amélioration de la méthode est anonymisée et validée explicitement par l'utilisateur avant envoi.
+3. **3 Horizons Simultanés : Urgence · Progrès · Demain (`MOC-016`)** : binôme `Stratégie` × `Prospective` aux Portes 00, 5 et 6 (*« Prospective éclaire sans veto, Stratégie arbitre »*) — patchs **Urgence (0–1 an)** avec date de péremption sans sabotage du moyen terme, améliorations **Progrès (1–3/5 ans)** vérifiées non verrouillantes face à l'avenir (`✅/⚠️/⛔`), et **2–3 ruptures Demain (5–15+ ans)** sourcées (3 classes étanches : inertielle / observée / hypothèse) ancrées par 1–2 gestes « sans regret » dès l'an 1 et 2–3 signaux d'alerte avancés en Porte 6.
+4. **1 page de synthèse par étape** (format tableau A3/A4) avec arrêt pour validation avant de passer à la suite.
+5. **Zéro acronyme opaque** : toute planche livrée est rédigée en français clair, compréhensible en 3 à 5 secondes sans lexique.
+6. **Contre-épreuve physique, variabilité & réalité réglementaire** : vérification systématique de l'unité, de l'assiette plafond, du cycle pluriannuel, de la **dispersion (moyenne vs 90e centile)** et du terrain avant toute conclusion — et **Test de Réalité Réglementaire (`MP-003`)** pour ne jamais transformer une loi ou un quota sans sanction (ou déjà couvert par l'offre standard) en faux marché nouveau.
+7. **Catégories financières strictement séparées & équation sans boîte noire (`MOC-014`)** : ne jamais additionner économies réelles, réaffectations à budget constant (0 €), effort budgétaire net assumé et dépenses futures évitées ; boucler l'équation ligne à ligne, afficher tout solde consolidé en **2 lignes étanches** (*vs budget voté actuel* et *vs dérive du statu quo*), et verrouiller jusqu'en Étape 5 la liste exacte des chantiers retenus en Porte 2.
+8. **Preuve terrain avant généralisation** : pilotes équilibrés sur zone modèle `AA → A → B` (≥ 3 cycles stables) et règle *« 1 règle nouvelle = 2 formulaires supprimés »*.
+9. **Confidentialité absolue** : aucune télémétrie cachée ; toute proposition d'amélioration de la méthode est anonymisée et validée explicitement par l'utilisateur avant envoi.
 
 ---
 
