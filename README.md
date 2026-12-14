@@ -26,20 +26,28 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 
 ---
 
-## Ce que contient KAIZ.AI (`v1.4.2`)
+## Ce que contient KAIZ.AI (`v1.5.0`)
 
-- **14 agents spécialisés** (`agents/`) :
-  - *Orchestrateur* (`kaiz-orchestrateur`)
-  - *4 agents de gouvernance avec droit de blocage* : **Stratégie** (veto hors-goulot), **Bon Sens** (carton rouge « Hors-Sol » et zéro acronyme opaque), **Statistique & Données** (**qualification amont hors a priori des données les plus à la pointe d'experts et d'un éventail élargi de points de vue documentés** — collecte 100 % légale, filtrage ensuite par la méthode + marquage **`TRÈS SPÉCIFIQUE`** avec accord explicite pour PC/data centres utilisateur, Pareto en cascade, Test D-A-C, catégories financières strictement séparées), **Méthode** (verrou d'étape et contre-hypothèse physique).
-  - *5 spécialistes métier* : Déploiement des coûts, Amélioration ciblée, Maintenance & Équipements, Qualité/Sécurité/Environnement/Client, Humain & Culture (subsidiarité en 3 étages + Pilier RH mise en œuvre humaine).
-  - *4 gardiens KPIs, qualité & clôture PDCA* : **KPIs Opérationnels** (`kaiz-kpis` — 3 à 5 indicateurs terrain bouclés de la Fiche 0 à la Fiche 5), **Déjargonnage** (`kaiz-dejargonnage` — sas français clair avant chaque livraison), **Conclusion** (`kaiz-conclusion` — contrôle anti-dérive à chaque étape + bilan final indépendant) et **Relance** (`kaiz-relance` — Fiche 6 ciblée sur les seuls manques détectés, sans toucher aux acquis).
+- **17 agents spécialisés** (`agents/`) :
+  - *4 agents de gouvernance avec droit de blocage* : **Stratégie** (veto hors-goulot, Goulot Interne vs Externe, Carte des Piliers, anticipation goulot n° 2), **Bon Sens** (carton rouge « Hors-Sol », plafond anti-bureaucratie 1/2/3 spécialistes et zéro acronyme opaque), **Statistique & Données** (**qualification amont hors a priori des données les plus à la pointe d'experts et d'un éventail élargi de points de vue documentés** — collecte 100 % légale + marquage **`TRÈS SPÉCIFIQUE`** avec accord explicite pour PC/data centres utilisateur, Pareto en cascade, Test D-A-C, contrôle **moyenne vs variabilité**, catégories financières strictement séparées), **Méthode** (verrou `STOP GATE` anti-oubli de Piliers actifs, ordre TOC Exploiter → Subordonner → Élever, plancher Sécurité, contre-hypothèse physique et Route Map `AA → A → B`).
+  - *8 spécialistes métiers couvrant 100 % des 10 Piliers WCM (`MOC-015`)* :
+    - **Sécurité & Environnement** (`kaiz-she` — P1/P2, plancher sécurité Porte 5)
+    - **Service Client & Flux** (`kaiz-service-client-flux` — P3, Tambour–Tampon–Corde / DBR, variabilité & fractionnement lots)
+    - **Amélioration Ciblée** (`kaiz-focused-improvement` — P4, 7 étapes, 5 Pourquoi vérifiés)
+    - **Maintenance AM & PM** (`kaiz-tpm-maintenance` — P5/P6, AA/A/B/C, MTBF/MTTR, EWO)
+    - **Projets & Investissements EEM** (`kaiz-eem-investissements` — P7, DR-1 à DR-7, verrou anti-Capex prématuré, MP Data Sheets)
+    - **Qualité Produit & Service** (`kaiz-qualite` — P8, QA Matrix, 4M, contrôle qualité en amont du goulot)
+    - **Humain & Culture** (`kaiz-people-culture` — P9 & critères humains, subsidiarité 3 étages, Pilier RH)
+    - **Déploiement des Coûts** (`kaiz-cost-deployment` — P10, Matrices A–E, causal vs résultant, ICE)
+  - *4 gardiens KPIs, qualité & clôture PDCA* : **KPIs Opérationnels** (`kaiz-kpis` — 3 à 5 indicateurs terrain `T / I / OE` sans KPI local pervers sur non-goulot), **Déjargonnage** (`kaiz-dejargonnage` — sas français clair), **Conclusion** (`kaiz-conclusion` — contrôle anti-dérive + Piliers actifs à chaque étape + bilan final indépendant) et **Relance** (`kaiz-relance` — Fiche 6 ciblée sans toucher aux acquis).
+  - *Orchestrateur délégué en veille par défaut* (`kaiz-orchestrateur` — l'agent principal pilote directement les spécialistes et gardiens sans double couche ; convoqué uniquement pour délégation autonome ou audit d'orchestration).
 - **10 skills activables à la demande** (`skills/`) :
-  - `kaiz-lancer-revue` — Point d'entrée unique d'une revue complète verrouillée par étapes
+  - `kaiz-lancer-revue` — Point d'entrée unique d'une revue complète verrouillée par étapes (Poka-Yoke Piliers + 6 verrous TOC)
   - `kaiz-cost-deployment` — Déploiement des coûts, pertes causales/résultantes et matrice Impact/Coût/Facilité
   - `kaiz-major-kaizen` — Résolution structurée en 7 étapes (5G, 5W+1H, 5 Pourquoi vérifiés)
   - `kaiz-audit-20-criteria` — Grille d'audit 20 critères / 100 points (zéro demi-point)
   - `kaiz-benefits-tracking` — Suivi des bénéfices, catégories financières strictement séparées et stabilité ≥ 3 mois
-  - `kaiz-theory-of-constraints` — Playbook Théorie des Contraintes
+  - `kaiz-theory-of-constraints` — Playbook Théorie des Contraintes (*The Goal*)
   - `kaiz-entreprise-liberee` — Playbook Confiance & Responsabilisation
   - `kaiz-synthese-a4-pdf` — Génération de dossiers PDF A4 paysage (1 fiche par page, vérifié visuellement)
   - `kaiz-agent-kaizen` — Boucle d'auto-amélioration locale (MOC)
@@ -47,14 +55,15 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 
 ---
 
-## Les 7 Règles d'Or KAIZ.AI
+## Les 8 Règles d'Or KAIZ.AI
 1. **Qualification amont des sources de données hors a priori (`MOC-012` / `MOC-013`)** : avant toute analyse, l'agent Données qualifie un panel court (5 à 8 sources) combinant **les données les plus à la pointe d'experts** et **une pluralité élargie de points de vue documentés** (collecte 100 % légale, zéro hackage), laissant ensuite la méthode trancher sur preuves ce qu'elle retient ou élimine ; si un sujet appelle des données situées sur les PC ou data centres de l'utilisateur, il le signale en **`TRÈS SPÉCIFIQUE`** et demande systématiquement son accord explicite.
-2. **1 page de synthèse par étape** (format tableau A3/A4) avec arrêt pour validation avant de passer à la suite.
-3. **Zéro acronyme opaque** : toute planche livrée est rédigée en français clair, compréhensible en 3 à 5 secondes sans lexique.
-4. **Contre-épreuve physique & réalité réglementaire** : vérification systématique de l'unité, de l'assiette plafond, du cycle pluriannuel et du terrain avant toute conclusion — et **Test de Réalité Réglementaire (`MP-003`)** pour ne jamais transformer une loi ou un quota sans sanction (ou déjà couvert par l'offre standard) en faux marché nouveau.
-5. **Catégories financières strictement séparées & équation sans boîte noire (`MOC-014`)** : ne jamais additionner économies réelles, réaffectations à budget constant (0 €), effort budgétaire net assumé et dépenses futures évitées ; boucler l'équation ligne à ligne, afficher tout solde consolidé en **2 lignes étanches** (*vs budget voté actuel* et *vs dérive du statu quo*), et verrouiller jusqu'en Étape 5 la liste exacte des chantiers retenus en Porte 2.
-6. **Preuve terrain avant généralisation** : pilotes volontaires et règle *« 1 règle nouvelle = 2 formulaires supprimés »*.
-7. **Confidentialité absolue** : aucune télémétrie cachée ; toute proposition d'amélioration de la méthode est anonymisée et validée explicitement par l'utilisateur avant envoi.
+2. **Poka-Yoke Piliers & 6 Verrous TOC *The Goal* (`MOC-015`)** : Carte d'Activation des 10 Piliers (2–3 actifs max sur le goulot) contrôlée par des tiers (`Méthode` + `Conclusion`), plafond anti-bureaucratie (1/2/3 spécialistes), ordre obligatoire **Exploiter à 0 € → Subordonner (DBR + qualité amont du goulot + oisiveté utile des non-goulots) → Élever/Investir**, plancher Sécurité obligatoire en Porte 5, déploiement `AA → A → B` et anticipation du **goulot n° 2**.
+3. **1 page de synthèse par étape** (format tableau A3/A4) avec arrêt pour validation avant de passer à la suite.
+4. **Zéro acronyme opaque** : toute planche livrée est rédigée en français clair, compréhensible en 3 à 5 secondes sans lexique.
+5. **Contre-épreuve physique, variabilité & réalité réglementaire** : vérification systématique de l'unité, de l'assiette plafond, du cycle pluriannuel, de la **dispersion (moyenne vs 90e centile)** et du terrain avant toute conclusion — et **Test de Réalité Réglementaire (`MP-003`)** pour ne jamais transformer une loi ou un quota sans sanction (ou déjà couvert par l'offre standard) en faux marché nouveau.
+6. **Catégories financières strictement séparées & équation sans boîte noire (`MOC-014`)** : ne jamais additionner économies réelles, réaffectations à budget constant (0 €), effort budgétaire net assumé et dépenses futures évitées ; boucler l'équation ligne à ligne, afficher tout solde consolidé en **2 lignes étanches** (*vs budget voté actuel* et *vs dérive du statu quo*), et verrouiller jusqu'en Étape 5 la liste exacte des chantiers retenus en Porte 2.
+7. **Preuve terrain avant généralisation** : pilotes équilibrés sur zone modèle `AA → A → B` (≥ 3 cycles stables) et règle *« 1 règle nouvelle = 2 formulaires supprimés »*.
+8. **Confidentialité absolue** : aucune télémétrie cachée ; toute proposition d'amélioration de la méthode est anonymisée et validée explicitement par l'utilisateur avant envoi.
 
 ---
 
