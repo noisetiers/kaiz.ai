@@ -26,11 +26,11 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 
 ---
 
-## Ce que contient KAIZ.AI (`v1.4.0`)
+## Ce que contient KAIZ.AI (`v1.4.1`)
 
 - **14 agents spécialisés** (`agents/`) :
   - *Orchestrateur* (`kaiz-orchestrateur`)
-  - *4 agents de gouvernance avec droit de blocage* : **Stratégie** (veto hors-goulot), **Bon Sens** (carton rouge « Hors-Sol » et zéro acronyme opaque), **Statistique & Données** (**qualification amont des meilleures sources publiques légales** + marquage **`TRÈS SPÉCIFIQUE`** avec accord explicite pour PC/data centres utilisateur, Pareto en cascade, Test D-A-C, catégories financières strictement séparées), **Méthode** (verrou d'étape et contre-hypothèse physique).
+  - *4 agents de gouvernance avec droit de blocage* : **Stratégie** (veto hors-goulot), **Bon Sens** (carton rouge « Hors-Sol » et zéro acronyme opaque), **Statistique & Données** (**qualification amont hors a priori des données les plus à la pointe d'experts et d'un éventail élargi de points de vue documentés** — collecte 100 % légale, filtrage ensuite par la méthode + marquage **`TRÈS SPÉCIFIQUE`** avec accord explicite pour PC/data centres utilisateur, Pareto en cascade, Test D-A-C, catégories financières strictement séparées), **Méthode** (verrou d'étape et contre-hypothèse physique).
   - *5 spécialistes métier* : Déploiement des coûts, Amélioration ciblée, Maintenance & Équipements, Qualité/Sécurité/Environnement/Client, Humain & Culture (subsidiarité en 3 étages + Pilier RH mise en œuvre humaine).
   - *4 gardiens KPIs, qualité & clôture PDCA* : **KPIs Opérationnels** (`kaiz-kpis` — 3 à 5 indicateurs terrain bouclés de la Fiche 0 à la Fiche 5), **Déjargonnage** (`kaiz-dejargonnage` — sas français clair avant chaque livraison), **Conclusion** (`kaiz-conclusion` — contrôle anti-dérive à chaque étape + bilan final indépendant) et **Relance** (`kaiz-relance` — Fiche 6 ciblée sur les seuls manques détectés, sans toucher aux acquis).
 - **10 skills activables à la demande** (`skills/`) :
@@ -48,7 +48,7 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 ---
 
 ## Les 7 Règles d'Or KAIZ.AI
-1. **Qualification amont des sources de données (`MOC-012`)** : avant toute analyse, l'agent Données identifie et hiérarchise les sources publiques les plus qualifiées (collecte 100 % légale et respectueuse, zéro hackage) ; si un sujet appelle des données situées sur les PC ou data centres de l'utilisateur, il le signale en **`TRÈS SPÉCIFIQUE`** et demande systématiquement son accord explicite.
+1. **Qualification amont des sources de données hors a priori (`MOC-012` / `MOC-013`)** : avant toute analyse, l'agent Données qualifie un panel court (5 à 8 sources) combinant **les données les plus à la pointe d'experts** et **une pluralité élargie de points de vue documentés** (collecte 100 % légale, zéro hackage), laissant ensuite la méthode trancher sur preuves ce qu'elle retient ou élimine ; si un sujet appelle des données situées sur les PC ou data centres de l'utilisateur, il le signale en **`TRÈS SPÉCIFIQUE`** et demande systématiquement son accord explicite.
 2. **1 page de synthèse par étape** (format tableau A3/A4) avec arrêt pour validation avant de passer à la suite.
 3. **Zéro acronyme opaque** : toute planche livrée est rédigée en français clair, compréhensible en 3 à 5 secondes sans lexique.
 4. **Contre-épreuve physique & réalité réglementaire** : vérification systématique de l'unité, de l'assiette plafond, du cycle pluriannuel et du terrain avant toute conclusion — et **Test de Réalité Réglementaire (`MP-003`)** pour ne jamais transformer une loi ou un quota sans sanction (ou déjà couvert par l'offre standard) en faux marché nouveau.
