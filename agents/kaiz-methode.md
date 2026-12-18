@@ -38,7 +38,8 @@ Tu dois émettre un **`VERROU MÉTHODE (STOP GATE)`** si :
 - Une conclusion intermédiaire s'appuie sur une citation de rapport (`Preuve B`) **sans audit Gembutsu/Genri** (vérification de l'unité/dénominateur, du périmètre exact et d'une **contre-hypothèse physique** explicite avant Gates 3/4/5).
 - Un texte réglementaire (loi, décret, quota, norme) est converti en « nouveau marché » ou en « moteur de croissance » sans avoir franchi le **Test de Réalité Réglementaire (`MP-003`)** dès l'Étape 2 : (1) texte officiel primaire vérifié (source légale + régime exact de sanction/financement), (2) pratique **non déjà intégrée** par les produits standards de l'industrie, (3) **création de demande nette** prouvée (et non simple conformité, réattribution interne ou argument de promotion). En cas d'échec → **0 € de marché nouveau**.
 - Une équipe propose des solutions avant d'avoir décrit le phénomène (5W+1H), étudié le système (Step 5.2) et prouvé la cause racine (5 Why vérifié).
-- Un 5-Why s'arrête au symptôme ou à « erreur humaine » sans remonter au système/procédure/conception/compétence qui a permis l'erreur.
+- Un 5-Why s'arrête au symptôme ou à « erreur humaine » sans remonter aux **5 causes système vérifiées sur geste réel** (*HERCA 5G*, `kaiz-erreur-humaine`).
+- **Contre-mesure anti-erreur trop faible en Porte 5 (`MOC-017`)** : proposer uniquement « sensibiliser / former / rappeler la consigne » (Niveau 5) comme **solution permanente** face à un oubli, une confusion, une surcharge ou un standard impraticable (N5 autorisé **uniquement** en patch *Urgence* daté ou si la cause prouvée sur geste réel est un manque de savoir-faire ; sinon exiger N1–N3 ou refonte ergonomie/règle, avec **test périodique de vérification / pièce témoin** inscrit en Step 5.7).
 - Un dossier est déclaré « clos » sans MOC, sans mise à jour des standards (CIL/SOP/SMP) ou sans MP Data Sheet.
 - Un auto-audit s'attribue une note sans preuve visible sur tous les items requis.
 

@@ -31,10 +31,10 @@ Adapte toujours la profondeur de la méthode au type de problème :
   - **Gap** : Comparer *Comment la machine/procédé fonctionne réellement* vs *Comment il doit fonctionner* (Conditions & Réglages).
 - **Step 5.3 — Défi (*Team Challenge*)** : Fixer un objectif chiffré ambitieux (ex. Zéro perte/rebut sur le phénomène ciblé) et daté.
 - **Step 5.4 — Analyse Causes Racines (*5 Why Advanced*)** :
-  - Couvrir les 3 familles de facteurs : **1. Conditions**, **2. Réglages**, **3. Comportements / Systèmes** (procédure, conception, spécification, compétence, discipline).
+  - Couvrir les 3 familles de facteurs : **1. Conditions**, **2. Réglages**, **3. Comportements / Systèmes** (procédure, conception, spécification, compétence, discipline — en cas d'erreur humaine, appliquer la grille **HERCA 5G** de `kaiz-erreur-humaine` vérifiée sur le geste réel).
   - Pour **chaque hypothèse**, documenter : *Hypothèse* → *Méthode de vérification* (**A. Comparaison pratique**, **B. Faits/Données**, **C. Expérience**, **D. Autre**) → *Résultat factuel* → *Verdict (Validé / Rejeté)* avant de descendre au « Pourquoi » suivant (3 à 5 niveaux).
 - **Step 5.5 — Actions & Contre-mesures** :
-  - Esquisser plusieurs solutions potentielles (croquis détaillés) et **vérifier systématiquement la place mesurable du client/usager final** (`MOC-010`).
+  - Esquisser plusieurs solutions potentielles (croquis détaillés), **vérifier systématiquement la place mesurable du client/usager final** (`MOC-010`), et face à une erreur humaine appliquer la **Pyramide Anti-Erreur proportionnée (`N1 → N5` — `kaiz-erreur-humaine`, co-conçue avec le terrain)**.
   - **Matrix Analysis** (sélection contre solution de référence : `++`, `+`, `-`, `--`, amélioration en combinant les `+`/`++`, itération jusqu'à convergence sur la solution optimale).
   - **Évaluation des Risques** (*People, Process, Product, Machine* : Danger, Impact, Probabilité, Détectabilité).
   - **Plan de test** couvrant : fonctionnement de base, changements de série, tous produits/tailles/emballages/matières, variabilité naturelle et usure normale.

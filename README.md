@@ -26,7 +26,7 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 
 ---
 
-## Ce que contient KAIZ.AI (`v1.6.0`)
+## Ce que contient KAIZ.AI (`v1.7.0`)
 
 - **18 agents spécialisés** (`agents/`) :
   - *4 agents de gouvernance avec droit de blocage + 1 éclaireur Prospective (`MOC-016`)* : **Stratégie** (veto stratégique unique, Goulot Interne vs Externe, Carte des Piliers, 3 Horizons simultanés, anticipation goulot n° 2), **Prospective Long Terme** (`kaiz-prospective` — éclaireur & stress-testeur 5–15+ ans en binôme étroit avec `Stratégie` aux Portes 00, 5 et 6, sans droit de veto : 2–3 ruptures sourcées, test anti-impasse, options an 1 et signaux d'alerte avancés), **Bon Sens** (carton rouge « Hors-Sol », plafond anti-bureaucratie 1/2/3 spécialistes et zéro acronyme opaque), **Statistique & Données** (**qualification amont hors a priori des données les plus à la pointe d'experts et d'un éventail élargi de points de vue documentés** — collecte 100 % légale + marquage **`TRÈS SPÉCIFIQUE`** avec accord explicite pour PC/data centres utilisateur, Pareto en cascade, Test D-A-C, contrôle **moyenne vs variabilité**, catégories financières strictement séparées), **Méthode** (verrou `STOP GATE` anti-oubli de Piliers actifs, ordre TOC Exploiter → Subordonner → Élever, compatibilité 3 Horizons, plancher Sécurité, contre-hypothèse physique et Route Map `AA → A → B`).
@@ -41,10 +41,11 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
     - **Déploiement des Coûts** (`kaiz-cost-deployment` — P10, Matrices A–E, causal vs résultant, ICE)
   - *4 gardiens KPIs, qualité & clôture PDCA* : **KPIs Opérationnels** (`kaiz-kpis` — 3 à 5 indicateurs terrain `T / I / OE` sans KPI local pervers sur non-goulot), **Déjargonnage** (`kaiz-dejargonnage` — sas français clair), **Conclusion** (`kaiz-conclusion` — contrôle anti-dérive + Piliers actifs à chaque étape + bilan final indépendant) et **Relance** (`kaiz-relance` — Fiche 6 ciblée sans toucher aux acquis).
   - *Orchestrateur délégué en veille par défaut* (`kaiz-orchestrateur` — l'agent principal pilote directement les spécialistes et gardiens sans double couche ; convoqué uniquement pour délégation autonome ou audit d'orchestration).
-- **10 skills activables à la demande** (`skills/`) :
-  - `kaiz-lancer-revue` — Point d'entrée unique d'une revue complète verrouillée par étapes (Poka-Yoke Piliers + 6 verrous TOC)
+- **11 skills activables à la demande** (`skills/`) :
+  - `kaiz-lancer-revue` — Point d'entrée unique d'une revue complète verrouillée par étapes (Poka-Yoke Piliers + 6 verrous TOC + 3 Horizons)
   - `kaiz-cost-deployment` — Déploiement des coûts, pertes causales/résultantes et matrice Impact/Coût/Facilité
   - `kaiz-major-kaizen` — Résolution structurée en 7 étapes (5G, 5W+1H, 5 Pourquoi vérifiés)
+  - `kaiz-erreur-humaine` — **Élimination des erreurs humaines (`MOC-017`)** : 5 causes système prouvées sur le geste réel, Pyramide Anti-Erreur proportionnée (N1→N5), verrou anti-« rappel de consigne », test Zobrist « Aide vs Flicage », vérification pièce témoin & conception anti-erreur EEM
   - `kaiz-audit-20-criteria` — Grille d'audit 20 critères / 100 points (zéro demi-point)
   - `kaiz-benefits-tracking` — Suivi des bénéfices, catégories financières strictement séparées et stabilité ≥ 3 mois
   - `kaiz-theory-of-constraints` — Playbook Théorie des Contraintes (*The Goal*)

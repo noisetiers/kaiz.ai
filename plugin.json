@@ -1,8 +1,8 @@
 {
   "name": "kaiz-ai",
   "displayName": "KAIZ.AI",
-  "version": "1.6.0",
-  "description": "Système multi-agents d'excellence opérationnelle et de résolution structurée de problèmes (WCM Yamashina × Théorie des Contraintes The Goal × 3 Horizons Urgence/Progrès/Demain × Management par la Confiance & Subsidiarité) : 18 agents (8 spécialistes métiers 10 Piliers WCM, 4 gouvernances à veto, Prospective Long Terme en binôme avec Stratégie, KPIs Opérationnels, Déjargonnage, Conclusion anti-dérive & Relance), verrou Poka-Yoke anti-oubli, 6 verrous TOC, Fiche 0 + Plan de Sources, Pareto en cascade & 5W+1H Est/N'est pas, déploiement AA→A→B, export PDF A4 et auto-amélioration compatible Gemini et Claude.",
+  "version": "1.7.0",
+  "description": "Système multi-agents d'excellence opérationnelle et de résolution structurée de problèmes (WCM Yamashina × Théorie des Contraintes The Goal × 3 Horizons Urgence/Progrès/Demain × Élimination des Erreurs Humaines × Management par la Confiance & Subsidiarité) : 18 agents, 11 skills (dont HERCA 5G & Pyramide Anti-Erreur Poka-Yoke), verrou Poka-Yoke anti-oubli, 6 verrous TOC, Fiche 0 + Plan de Sources, Pareto en cascade & 5W+1H Est/N'est pas, déploiement AA→A→B, export PDF A4 et auto-amélioration compatible Gemini et Claude.",
   "logo": "assets/logo.svg",
   "author": "KAIZ.AI",
   "homepage": "https://github.com/noisetiers/kaiz.ai",

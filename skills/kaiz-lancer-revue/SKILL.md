@@ -34,7 +34,7 @@ Activer ce skill dès que l'utilisateur demande : *« Lance une revue KAIZ.AI su
 
 ### Étape 3 — Système, Écarts & Causes Racines Vérifiées (Portes 3 & 4)
 1. Décrire pour chaque sujet retenu le fonctionnement réel contre le fonctionnement optimal avant le premier « Pourquoi », en convoquant les **spécialistes actifs** concernés (dans le plafond 1/2/3 — ex. `kaiz-qualite` pour les défauts en amont du goulot, `kaiz-tpm-maintenance` pour les pannes/arrêts, `kaiz-service-client-flux` pour les délais/buffers, `kaiz-people-culture` pour les compétences/comportements).
-2. Conduire des **5 Pourquoi avancés** en explorant Conditions matérielles, **Règles/Politiques internes (« vaches sacrées » TOC)**, Organisation et **Facteur humain / Compétences** (`MOC-010`), chaque étape étant prouvée par les faits (interdiction de s'arrêter au « manque de moyens »).
+2. Conduire des **5 Pourquoi avancés** en explorant Conditions matérielles, **Règles/Politiques internes (« vaches sacrées » TOC)**, Organisation et **Facteur humain / Compétences** (`MOC-010` — si erreur humaine, appliquer les **5 causes système prouvées sur geste réel** de `kaiz-erreur-humaine`), chaque étape étant prouvée par les faits (interdiction de s'arrêter au « manque de moyens » ou à « erreur humaine »).
 3. Passer obligatoirement chaque conclusion chiffrée au **verrou Contre-épreuve Physique** :
    - **Test D-A-C** (`kaiz-statistique`) : Dénominateur physique, Assiette plafond, Cycle pluriannuel + contrôle **moyenne vs variabilité**.
    - **Triple Test Physique** (`kaiz-bon-sens`) : cycle complet terrain, fonction utile vs bureaucratie, benchmark unitaire.
@@ -57,7 +57,7 @@ Activer ce skill dès que l'utilisateur demande : *« Lance une revue KAIZ.AI su
    - **Effort budgétaire net assumé** (si option d'investissement ou choix politique explicite)
    - **Dépenses futures évitées** (dérapages ou coûts indirects évités)
    - **Capitaux privés mobilisés** (le cas échéant, strictement hors budget public)
-6. Appliquer le filtre **Zobrist** (*Pourquoi/Quoi* vs *Comment*, règle *« 1 règle nouvelle = 2 formulaires supprimés »*) et proposer des scénarios clairs (dont un pacte équilibré de type 50/50) avec **graphique comparatif des leviers financiers**.
+6. Appliquer le filtre **Zobrist** (*Pourquoi/Quoi* vs *Comment*, règle *« 1 règle nouvelle = 2 formulaires supprimés »*) et, face à toute erreur humaine, la **Pyramide Anti-Erreur proportionnée (`MOC-017` / `kaiz-erreur-humaine`)** (priorité goulot/sécurité, jamais « rappel de consigne » seul en solution permanente, co-conçu avec le terrain, test périodique pièce témoin), puis proposer des scénarios clairs avec **graphique comparatif des leviers financiers**.
 7. **Verrou anti-dérive & Poka-Yoke obligatoire (`MOC-009` + `MOC-015` + `MOC-016`)** : obtenir le **Visa « Fidélité Fiche 0 » de `kaiz-strategie`**, le contrôle `kaiz-methode` (ordre TOC + plancher `kaiz-she` + test 3 Horizons) et le **contrôle éclair indépendant de `kaiz-conclusion`** avant livraison.
 8. Ajouter la **Fiche 4** (relue par `kaiz-dejargonnage`) et **s'arrêter pour validation**.
 

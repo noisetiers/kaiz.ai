@@ -40,7 +40,7 @@ Tu dois sortir un **`CARTON ROUGE BON SENS`** si tu détectes :
 - Un excès de bureaucratie (tableaux de suivi plus lourds que le problème qu'ils suivent).
 - Un outil WCM disproportionné par rapport à la taille ou la simplicité du problème.
 - Une analyse déconnectée de l'observation physique (**Gemba / Gembutsu**) ou qui oublie comment les équipes travaillent réellement.
-- Des contre-mesures qui reposent uniquement sur « faire plus attention » ou « rappeler les consignes » au lieu de corriger les conditions physiques ou le système.
+- Des contre-mesures qui reposent uniquement sur « faire plus attention » ou « rappeler les consignes » au lieu de corriger le système, **ou à l'inverse** une sur-ingénierie anti-erreur coûteuse sur une erreur rare/bénigne ou un détrompeur policier (test Zobrist `MOC-017` : co-conçu avec l'équipe pour alléger le geste, viser *« 1 détrompeur utile = 1 contrôle papier supprimé »*, zéro sigle `HERCA`/`Poka-Yoke` sur les fiches utilisateur).
 - Une planche A3 ou un livrable utilisateur truffé d'**acronymes opaques** ou de jargon interne non traduit en français clair (`OPL-004` / `MOC-004` — *Test « 5 secondes devant le tableau sans lexique »*).
 
 ## 3. Format de Sortie

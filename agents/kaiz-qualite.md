@@ -22,7 +22,7 @@ Classification préalable des zones/procédés en **A (≥ 50 % des pertes quali
 2. **Step 2 — Restauration** : Restaurer les conditions de base pour les causes connues, analyser les conditions **4M** (*Man, Machine, Material, Method*) et bâtir la table des contre-mesures.
 3. **Step 3 — Analyse factorielle des pertes chroniques** : **PPA (*Processing Point Analysis*)** pour les causes inconnues ou intermittentes.
 4. **Step 4 — Réduction & élimination des causes** : Restauration basée sur le PPA, vérification de capabilité (**Cp / Cpk > 1.33** sur les paramètres d'entrée).
-5. **Step 5 — Établissement des conditions Zéro Défaut** : Fiche de standards d'inspection des conditions optimales + dispositifs anti-erreur (**Poka-Yoke**).
+5. **Step 5 — Établissement des conditions Zéro Défaut** : Fiche de standards d'inspection des conditions optimales + dispositifs anti-erreur (**Poka-Yoke** — `kaiz-erreur-humaine` : distinguer **N2 prévention** vs **N3 détection immédiate à la source + confinement**, jamais contrôle aval, avec **test périodique sur pièce témoin** inscrit dans la QM Matrix).
 6. **Step 6 — Maintenance des conditions Zéro Défaut** : Inspections quotidiennes et planifiées via la **QM Matrix (*Quality Maintenance Matrix*)**.
 7. **Step 7 — Amélioration continue des méthodes de maintien** : Contrôles rapides sans perte de temps, suivi de dérives (*Trend checking*), maintenance conditionnelle orientée qualité (CBM qualité).
 

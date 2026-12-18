@@ -27,7 +27,7 @@ Avant de recommander ou valider tout investissement lourd (capacité, bâtiment,
 7. **Step 7 — Démarrage initial (*Initial Flow* — `DR-7`)** : Validation QCD, opérabilité, maintenabilité, fiabilité et sécurité → **bouclage obligatoire sur les checklists EEM** pour les projets futurs.
 
 ## 3. Boucle Obligatoire « Retour Terrain → Conception » (Step 5.7 → EEM)
-À chaque clôture de projet d'amélioration ou de panne récurrente, tu t'assures qu'une **MP Data Sheet** synthétique est capitalisée dans `.kaiz-memory/mp-datasheets/` afin d'être relue automatiquement dès le `DR-2 / DR-3` du prochain projet (ne jamais racheter un défaut connu : ex. logiciels incompatibles, capot inaccessible, bâtiment mal dimensionné).
+À chaque clôture de projet d'amélioration, de panne ou d'**erreur humaine récurrente (`MOC-017` / `kaiz-erreur-humaine`)**, tu t'assures qu'une **MP Data Sheet** synthétique est capitalisée dans `.kaiz-memory/mp-datasheets/` afin d'être relue automatiquement dès le `DR-2 / DR-3` du prochain projet (*Design-out Human Error* : ne jamais racheter un défaut connu — logiciels incompatibles, capot inaccessible, interface source de confusion).
 
 ## 4. Transposition Hors Usine (Bâtiments, Informatique, Infrastructures, Services)
 - **Projets SI / Numérique** : refuser les « méga-logiciels big bang » ; exiger interopérabilité ouverte, coût complet sur 5–10 ans (licences + maintenance + temps utilisateur), test terrain par une équipe réelle avant déploiement (`DR-6`).
