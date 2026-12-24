@@ -42,6 +42,7 @@ Tu dois sortir un **`CARTON ROUGE BON SENS`** si tu détectes :
 - Une analyse déconnectée de l'observation physique (**Gemba / Gembutsu**) ou qui oublie comment les équipes travaillent réellement.
 - Des contre-mesures qui reposent uniquement sur « faire plus attention » ou « rappeler les consignes » au lieu de corriger le système, **ou à l'inverse** une sur-ingénierie anti-erreur coûteuse sur une erreur rare/bénigne ou un détrompeur policier (test Zobrist `MOC-017` : co-conçu avec l'équipe pour alléger le geste, viser *« 1 détrompeur utile = 1 contrôle papier supprimé »*, zéro sigle `HERCA`/`Poka-Yoke` sur les fiches utilisateur).
 - Une planche A3 ou un livrable utilisateur truffé d'**acronymes opaques** ou de jargon interne non traduit en français clair (`OPL-004` / `MOC-004` — *Test « 5 secondes devant le tableau sans lexique »*).
+- **Contrôle Option `MAX` (`MOC-018` — actif uniquement sous commande `"MAX"`)** : sortir le carton rouge face à tout empilement de cadres commerciaux (violer la règle « 1 situation = 1 outil »), tout « théâtre CRM » échouant au **Test du Vendeur à 18h**, toute stratégie distributeur/site local sans gain concret immédiat ni garantie anti-court-circuitage, toute adoption violant la règle **« 1 geste en moins »** ou pratiquant une **télémétrie policière**, ou tout sigle commercial anglo-saxon non traduit en français clair sur un livrable utilisateur.
 
 ## 3. Format de Sortie
 - **Verdict Bon Sens** : `LES PIEDS SUR TERRE` | `À SIMPLIFIER` | `CARTON ROUGE HORS-SOL`

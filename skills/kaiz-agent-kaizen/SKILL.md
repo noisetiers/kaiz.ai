@@ -14,11 +14,13 @@ Ce protocole applique le **PDCA WCM** aux agents eux-mêmes afin qu'ils devienne
 - `mp-datasheets/` — *Maintenance Prevention Data Sheets* méthodologiques (erreurs de raisonnement à ne plus reproduire).
 - `data-catalog/loss-taxonomy-and-kpis.md` — Dictionnaire de données maintenu par `kaiz-statistique`.
 - `moc-proposals.md` — File des propositions d'évolution structurelle des prompts/règles soumises à validation humaine.
+- `max-learning/` *(uniquement lorsque l'option `MAX` est utilisée — `MOC-018`)* — Mémoire vivante commerce terrain & adoption (`arguments-et-objections-prouves.md`, `retours-gagnes-perdus-adoption.md`, `lecons-produit-et-methode.md`).
 
 ## Quand Déclencher la Boucle ?
 1. À la clôture d'un dossier WCM (Cost Deployment, Major Kaizen, Audit, diagnostic).
 2. Dès que l'utilisateur (sponsor) corrige un agent, rejette une piste ou apporte une nuance métier précieuse.
 3. Quand un agent de gouvernance (`kaiz-strategie`, `kaiz-bon-sens`, `kaiz-statistique`, `kaiz-methode`) émet un veto qui révèle un angle mort récurrent d'un autre agent.
+4. *(Option `MAX` active uniquement)* Après tout rendez-vous commercial clé, verdict d'affaire (**gagné, perdu ou sans décision** — à froid, à partir des mots exacts du client) ou jalon d'adoption **J+30 / J+90** (`Fiche MAX-L` → `.kaiz-memory/max-learning/` → MOC si pattern répété ≥ 2–3 fois).
 
 ## Déroulé en 5 Étapes (Post-Action PDCA)
 

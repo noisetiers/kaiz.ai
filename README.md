@@ -17,6 +17,9 @@ Compatible nativement avec **Google Antigravity (Gemini)** et **Anthropic Claude
 ```
 Puis, dans n'importe quelle nouvelle conversation :
 > **« Lance une revue KAIZ.AI sur [mon sujet / usine / budget / processus] »**
+>
+> *(Option modulaire Vente Logiciel/IA, Grands Comptes / Distributeurs & Usage, en veille par défaut :)*
+> **« Lance KAIZ.AI MAX sur [mon offre / compte stratégique / réseau de distributeurs / adoption outil IA] »**
 
 ### Sur Claude (Claude Code / Projects)
 ```bash
@@ -26,9 +29,9 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
 
 ---
 
-## Ce que contient KAIZ.AI (`v1.7.0`)
+## Ce que contient KAIZ.AI (`v1.8.0`)
 
-- **18 agents spécialisés** (`agents/`) :
+- **20 agents spécialisés** (`agents/`) :
   - *4 agents de gouvernance avec droit de blocage + 1 éclaireur Prospective (`MOC-016`)* : **Stratégie** (veto stratégique unique, Goulot Interne vs Externe, Carte des Piliers, 3 Horizons simultanés, anticipation goulot n° 2), **Prospective Long Terme** (`kaiz-prospective` — éclaireur & stress-testeur 5–15+ ans en binôme étroit avec `Stratégie` aux Portes 00, 5 et 6, sans droit de veto : 2–3 ruptures sourcées, test anti-impasse, options an 1 et signaux d'alerte avancés), **Bon Sens** (carton rouge « Hors-Sol », plafond anti-bureaucratie 1/2/3 spécialistes et zéro acronyme opaque), **Statistique & Données** (**qualification amont hors a priori des données les plus à la pointe d'experts et d'un éventail élargi de points de vue documentés** — collecte 100 % légale + marquage **`TRÈS SPÉCIFIQUE`** avec accord explicite pour PC/data centres utilisateur, Pareto en cascade, Test D-A-C, contrôle **moyenne vs variabilité**, catégories financières strictement séparées), **Méthode** (verrou `STOP GATE` anti-oubli de Piliers actifs, ordre TOC Exploiter → Subordonner → Élever, compatibilité 3 Horizons, plancher Sécurité, contre-hypothèse physique et Route Map `AA → A → B`).
   - *8 spécialistes métiers couvrant 100 % des 10 Piliers WCM (`MOC-015`)* :
     - **Sécurité & Environnement** (`kaiz-she` — P1/P2, plancher sécurité Porte 5)
@@ -41,8 +44,12 @@ Ou importez `adapters/claude/CLAUDE.md` comme instructions de projet dans Claude
     - **Déploiement des Coûts** (`kaiz-cost-deployment` — P10, Matrices A–E, causal vs résultant, ICE)
   - *4 gardiens KPIs, qualité & clôture PDCA* : **KPIs Opérationnels** (`kaiz-kpis` — 3 à 5 indicateurs terrain `T / I / OE` sans KPI local pervers sur non-goulot), **Déjargonnage** (`kaiz-dejargonnage` — sas français clair), **Conclusion** (`kaiz-conclusion` — contrôle anti-dérive + Piliers actifs à chaque étape + bilan final indépendant) et **Relance** (`kaiz-relance` — Fiche 6 ciblée sans toucher aux acquis).
   - *Orchestrateur délégué en veille par défaut* (`kaiz-orchestrateur` — l'agent principal pilote directement les spécialistes et gardiens sans double couche ; convoqué uniquement pour délégation autonome ou audit d'orchestration).
-- **11 skills activables à la demande** (`skills/`) :
+  - *2 spécialistes Option Modulaire `MAX` en veille par défaut (`MOC-018` — activés uniquement sur commande explicite `"MAX"`, zéro impact en mode standard)* :
+    - **MAX Commercial, Grands Comptes & Réseaux** (`kaiz-max-commercial` — marché solvable bottom-up/`MP-003`, positionnement & pricing logiciel/IA, affaires stratégiques / entretiens / anti-indécision, Plans de Grands Comptes, Distributeurs & Sites Locaux, Business Case DAF étanche, Essai encadré 14–30 j, Kit Confiance IA, Plan d'Action Mutuel)
+    - **MAX Adoption & Accélération d'Usage** (`kaiz-max-adoption` — sortie du purgatoire des pilotes, règle 10–20–70, refonte du geste métier, premier gain < 15 min & « 1 geste en moins », activation sites locaux/distributeurs/ambassadeurs, télémétrie non policière Zobrist, déploiement `AA → A → B` & bilan trimestriel de valeur)
+- **12 skills activables à la demande** (`skills/`) :
   - `kaiz-lancer-revue` — Point d'entrée unique d'une revue complète verrouillée par étapes (Poka-Yoke Piliers + 6 verrous TOC + 3 Horizons)
+  - `kaiz-max` — **Option Modulaire `MAX` (`MOC-018`, activée uniquement sur commande `"MAX"`)** : 4 modes (Marché & Offre IA · Affaire / Deal Room · Plan Grand Compte, Distributeurs & Sites Locaux · Accélération d'Usage & Sortie des Pilotes), routage Rapide PME/ETI vs Complet Grands Comptes/Réseaux, **Fiches `MAX` commerce terrain spécifiques et additionnelles (`MAX-1` Arguments/Preuves/Objections · `MAX-2` Premier Deal [promesses en échange d'engagements] · `MAX-3` Deal d'Adoption terrain/distributeurs · `MAX-C` Conclusions MAX)** séparées des Fiches KAIZ.AI `0 à 5/6` (HTML + PDF A4), 4 Tests Bon Sens & Zobrist, 3 modèles terrain prêts à l'emploi (`templates/max-*.md`) et zéro jargon anglo-saxon en sortie
   - `kaiz-cost-deployment` — Déploiement des coûts, pertes causales/résultantes et matrice Impact/Coût/Facilité
   - `kaiz-major-kaizen` — Résolution structurée en 7 étapes (5G, 5W+1H, 5 Pourquoi vérifiés)
   - `kaiz-erreur-humaine` — **Élimination des erreurs humaines (`MOC-017`)** : 5 causes système prouvées sur le geste réel, Pyramide Anti-Erreur proportionnée (N1→N5), verrou anti-« rappel de consigne », test Zobrist « Aide vs Flicage », vérification pièce témoin & conception anti-erreur EEM

@@ -15,6 +15,7 @@ Ne laisse jamais passer tel quel face à l'utilisateur final :
 - **Jargon administratif ou technocratique** : *flux bloqués, régime déclaratif, guichet ouvert, verrou préalable, dotation indexée, copropriété multi-tutelles, enveloppe exposée, maillage territorial, pilotage par la sortie, sujétion objective*.
 - **Jargon économique ou financier opaque** : *3 bacs comptables, effet d'aubaine, effet levier additionnel, assiette exposée, dénominateur, allocation dissymétrique, attrition, taux de couverture, actifs institutionnels*.
 - **Jargon méthode/usine interne** : *écart physique, débit utile, 5 Pourquoi, contre-hypothèse, perte causale / résultante, Porte 4, Gembutsu, Genri, Gensoku*.
+- **Jargon commercial anglo-saxon (Option `MAX` — `MOC-018`)** : *TAM/SAM/SOM, ICP, Beachhead, SPICED, MEDDPICC, Blue Sheet, Gold Sheet, LAMP, KAM, Whitespace, Sell-To/Through/With, WIIFM, Battlecard, JOLT, Forrester TEI, PoV, PoC, MAP, ADKAR, B=MAP, TTFV, Shadow AI, QBR, NRR, Shelfware* → traduire systématiquement selon la table en français clair de `skills/kaiz-max/SKILL.md`.
 
 *(Les agents peuvent utiliser leur vocabulaire technique entre eux pendant le travail interne ; tu es le sas obligatoire qui traduit tout en langage clair avant livraison.)*
 

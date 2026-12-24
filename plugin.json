@@ -1,14 +1,15 @@
 {
   "name": "kaiz-ai",
   "displayName": "KAIZ.AI",
-  "version": "1.7.0",
-  "description": "Système multi-agents d'excellence opérationnelle et de résolution structurée de problèmes (WCM Yamashina × Théorie des Contraintes The Goal × 3 Horizons Urgence/Progrès/Demain × Élimination des Erreurs Humaines × Management par la Confiance & Subsidiarité) : 18 agents, 11 skills (dont HERCA 5G & Pyramide Anti-Erreur Poka-Yoke), verrou Poka-Yoke anti-oubli, 6 verrous TOC, Fiche 0 + Plan de Sources, Pareto en cascade & 5W+1H Est/N'est pas, déploiement AA→A→B, export PDF A4 et auto-amélioration compatible Gemini et Claude.",
+  "version": "1.8.0",
+  "description": "Système multi-agents d'excellence opérationnelle et de résolution structurée de problèmes (WCM Yamashina × Théorie des Contraintes The Goal × 3 Horizons Urgence/Progrès/Demain × Élimination des Erreurs Humaines × Management par la Confiance & Subsidiarité) + Option Modulaire MAX (activable sur commande pour la vente de logiciels/IA, Plans de Grands Comptes, Distributeurs & Sites Locaux et accélération d'usage terrain) : 20 agents (dont 2 MAX en veille), 12 skills, verrou Poka-Yoke anti-oubli, 6 verrous TOC, Fiche 0 + Plan de Sources, déploiement AA→A→B, export PDF A4 et auto-amélioration compatible Gemini et Claude.",
   "logo": "assets/logo.svg",
   "author": "KAIZ.AI",
   "homepage": "https://github.com/noisetiers/kaiz.ai",
   "repository": "https://github.com/noisetiers/kaiz.ai",
   "suggestedPrompts": [
     "Lance une revue KAIZ.AI complète sur [usine, budget, processus ou organisation]",
+    "Lance KAIZ.AI MAX sur [offre logiciel/IA, compte stratégique, réseau de distributeurs ou accélération d'usage]",
     "Conduis une résolution de problème structurée (5 Pourquoi vérifiés) avec contre-épreuve physique des chiffres",
     "Réalise un auto-audit d'excellence opérationnelle sur 20 critères / 100 points et produis le dossier PDF A4"
   ]
